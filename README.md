@@ -1,50 +1,46 @@
-# Welcome to your Expo app 👋
+# rn-quick-maths
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A fun and interactive React Native app that lets you practice quick math calculations and boost your mental agility on the go.
 
-## Get started
 
-1. Install dependencies
+## Features
 
-   ```bash
-   npm install
-   ```
+- **Quick Math Quiz Screen** – Randomly generates math problems (addition, subtraction, multiplication, or division).
+- **Score Tracking** – Keeps track of correct and incorrect answers.
+- **Timer Mode** – Challenge yourself to solve as many problems as possible before time runs out.
+- **Difficulty Levels** – Choose between easy, medium, or hard modes.
+- **Instant Feedback** – Get immediate confirmation after each answer.
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+## Learning Goals
 
-In the output, you'll find options to open the app in a
+- Practice creating interactive UI with **React Native components**.
+- Implement **state management** for game logic and score tracking.
+- Use **React Navigation** for switching between screens (e.g., Home, Quiz, Results).
+- Work with **timers and intervals** in React Native.
+- Optionally, persist high scores using **AsyncStorage**.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Screens
 
-## Get a fresh project
+### 1. Home Screen
+- Select difficulty level (Easy, Medium, Hard).  
+- Start quiz button → Navigates to Quick Math Quiz.
 
-When you're ready, run:
+### 2. Quick Math Quiz
+- Displays random arithmetic problems.  
+- User inputs answer → Immediate feedback shown.  
+- Timer countdown displayed.  
 
-```bash
-npm run reset-project
-```
+### 3. Results Screen
+- Shows total correct and incorrect answers.  
+- Displays accuracy percentage.  
+- Option to restart or return to Home.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Future Enhancements
 
-## Learn more
+- Leaderboard system (local or online).  
+- Sound effects and animations for correct/incorrect answers.  
+- Daily challenge mode.  
+- Profile or progress tracking over time.
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
